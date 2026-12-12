@@ -29,7 +29,7 @@ A lightweight command-line interface (CLI) tool built in **Python** for fast gen
 
 2. **Install dependencies:**
    ```bash
-   pip install biopython matplotlib
+   pip install biopython matplotlib pyfiglet
    ```
 
 3. **Run the application:**
