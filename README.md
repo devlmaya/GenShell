@@ -1,8 +1,8 @@
-# 🧬 GenShell
+# GenShell
 
 A lightweight command-line interface (CLI) tool built in **Python** for fast genetic sequence analysis and visualization.
 
-## ✨ Features
+## Features
 
 * **Flexible Input:** Analyze manually entered DNA sequences or load standard **FASTA** files (`.fasta`, `.fna`).
 * **Core Molecular Analysis:**
@@ -13,13 +13,13 @@ A lightweight command-line interface (CLI) tool built in **Python** for fast gen
   5. **Reverse:** Generates the reversed sequence.
   6. **Data Visualization:** Renders a statistical chart of the GC content using **Matplotlib**.
 
-## 🛠️ Requirements
+## Requirements
 
 * Python 3.10 or higher
 * [Biopython](https://biopython.org/)
 * [Matplotlib](https://matplotlib.org/)
 
-## 🚀 Installation & Usage
+## Installation & Usage
 
 1. **Clone the repository:**
    ```bash
@@ -37,7 +37,7 @@ A lightweight command-line interface (CLI) tool built in **Python** for fast gen
    python main.py
    ```
 
-## 💻 Workflow Example
+## Workflow Example
 
 1. Upon launch, choose whether to load a FASTA file (`s`) or paste a DNA sequence manually (`n`).
 2. Select one of the numbered options from the menu to print the analysis in the console or open the chart window.
